@@ -5,10 +5,10 @@ function greetUser(name, age) {
   return `Hello, I am ${name} and I am ${age} years old.`;
 }
 
-console.log("%c" + greetUser(name, age), "font-style: italic;");
+console.log("%c" + greetUser(name, age), "color: #5283bf; font-style: italic; font-weight: bold;");
 
 
-//Acticity 2 and 3
+//Activity 2 and 3
 function getRandomColor() {
     let letters = "0123456789ABCDEF";
     let color = "#";
@@ -26,7 +26,7 @@ document.getElementById("colorBtn").addEventListener("click", function() {
   document.body.style.backgroundColor = randomColor;
 
   console.log("New background color:", randomColor);
-  console.log("Background updated successfully!");
+  console.log("Background is successfully change!");
 
   document.getElementById("colorCode").textContent = "Current Color: " + randomColor;
 });
